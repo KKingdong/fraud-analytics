@@ -19,4 +19,18 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   setToggle();
   window.addEventListener('hashchange', setToggle);
+
+  const video = document.querySelector('.demo video');
+  if (video) {
+    document.querySelectorAll('[data-seek]').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        video.currentTime = Number(link.dataset.seek);
+        video.focus();
+        video.scrollIntoView({block: 'center'});
+        video.play().catch(() => video.focus());
+      });
+    });
+  }
 });

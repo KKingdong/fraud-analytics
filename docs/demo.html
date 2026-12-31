@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f9f6">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; img-src &#39;self&#39;; media-src &#39;self&#39;; style-src &#39;self&#39;; script-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+  <title data-en="Offline demonstration · fraud_analytics">오프라인 시연 · fraud_analytics</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="language.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span lang="ko">본문으로 건너뛰기</span><span lang="en">Skip to content</span></a>
+  <header class="bar">
+    <div class="wrap top">
+      <a class="brand" data-page href="index.html"><img width="39" height="39" src="mark.svg" alt="">fraud<span>_</span>analytics</a>
+      <nav>
+        <a data-page href="index.html"><span lang="ko">개요</span><span lang="en">Overview</span></a>
+        <a data-page href="privacy.html"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span></a>
+        <a data-page href="terms.html"><span lang="ko">이용약관</span><span lang="en">Terms of Use</span></a>
+      </nav>
+      <a class="lang" href="?lang=en" hreflang="en"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 1 1 2 12a10 10 0 0 1 20 0ZM2 12h20M12 2c5 6 5 14 0 20-5-6-5-14 0-20Z"/></svg><span lang="ko">English</span><span lang="en">한국어</span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap demo">
+    <div class="kicker"><b></b><span lang="ko">오프라인 시연 · 1분 2초</span><span lang="en">Offline demonstration · 1 min 2 sec</span></div>
+    <h1><span lang="ko">채널 조회와 로컬 보고서</span><span lang="en">Channel lookup and local report</span></h1>
+    <p id="context"><span lang="ko">합성 자료로 실행한 시연입니다. 테스트 화면에 실제 프로그램의 터미널 출력과 영문 설명을 함께 표시합니다. API 키와 응답은 모의 값이며 외부 요청은 보내지 않았습니다.</span><span lang="en">This test uses synthetic data. The viewer shows the Python client’s terminal output with English notes. A mock key and simulated API responses replace live requests.</span></p>
+    <video controls playsinline preload="metadata" width="1600" height="900" aria-describedby="context steps" src="demo.mp4">
+      <a href="demo.mp4"><span lang="ko">MP4 파일 열기</span><span lang="en">Open the MP4 file</span></a>
+    </video>
+    <div class="demo-info">
+      <span><span lang="ko">무음 · 한국어 화면과 영문 해설</span><span lang="en">Silent · Korean interface with English notes</span></span>
+      <a href="demo.mp4"><span lang="ko">MP4 직접 열기</span><span lang="en">Open MP4 directly</span> ↗</a>
+    </div>
+    <section id="steps">
+      <h2><span lang="ko">시연 순서</span><span lang="en">Walkthrough</span></h2>
+      <ol>
+        <li><a href="demo.mp4#t=0" data-seek="0"><time>00:00</time><span lang="ko">입력과 동의</span><span lang="en">Input and consent</span></a>
+          <p><span lang="ko">가상 채널 주소를 입력하고 공개 조회를 선택합니다. 요청에 포함되는 정보, 약관 및 개인정보 안내를 확인합니다.</span><span lang="en">The operator enters a fictional channel URL, selects public lookup and reviews the data notice and terms before confirming.</span></p></li>
+        <li><a href="demo.mp4#t=15" data-seek="15"><time>00:15</time><span lang="ko">모의 응답 열람</span><span lang="en">Simulated responses</span></a>
+          <p><span lang="ko">채널, 영상, 댓글과 답글을 열람합니다. 같은 댓글이 여러 정렬에 표시될 수 있습니다. 종료하면 응답이 메모리에서 해제됩니다.</span><span lang="en">The viewer shows a channel, video, comment and reply. A comment can appear under multiple sort orders. Responses leave memory on exit.</span></p></li>
+        <li><a href="demo.mp4#t=40" data-seek="40"><time>00:40</time><span lang="ko">독립 자료 검토</span><span lang="en">Separate local review</span></a>
+          <p><span lang="ko">다른 가상 기록으로 로컬 보고서를 열어 근거와 공백을 확인합니다. 실제 API 자료에 파생 분석을 적용하지 않습니다.</span><span lang="en">A separate run uses a fictional classroom file to show sources and limitations in a local HTML report. Derived analytics are disabled for live API data.</span></p></li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bottom">
+      <div><a class="brand" data-page href="index.html"><img width="39" height="39" src="mark.svg" alt="">fraud<span>_</span>analytics</a><p><span lang="ko">운영자</span><span lang="en">Maintainer</span> · KKingdong</p></div>
+      <div class="footlinks"><a data-page href="privacy.html"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span></a><a data-page href="terms.html"><span lang="ko">이용약관</span><span lang="en">Terms of Use</span></a><a href="https://github.com/KKingdong/fraud-analytics/issues"><span lang="ko">문의</span><span lang="en">Contact</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
