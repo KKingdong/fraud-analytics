@@ -1,0 +1,21 @@
+# Publish only the documentation and its static assets.
+*
+!/.gitignore
+!/docs/
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/privacy.html
+!/docs/terms.html
+!/docs/style.css
+!/docs/language.js
+!/docs/mark.svg
+!/docs/youtube.png
+.env*
+*.pem
+*.key
+*.csv
+*.sql
+*.log
+*.json
+*.py
+*.zip
